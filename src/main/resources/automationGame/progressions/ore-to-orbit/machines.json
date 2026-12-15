@@ -1,0 +1,114 @@
+{
+  "machines": [
+    {
+      "id": "miner",
+      "kind": "producer",
+      "inputSize": 0,
+      "outputSize": 8,
+      "recipes": [],
+      "cost": {
+        "iron:INGOT": 5
+      },
+      "description": "Mines one ore of the chosen item every few ticks.",
+      "baseTime": 10
+    },
+    {
+      "id": "furnace",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "universal_smelting",
+        "steel"
+      ],
+      "cost": {
+        "iron:INGOT": 6
+      },
+      "description": "Smelts ore into ingots; with research also makes steel."
+    },
+    {
+      "id": "press",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "ingot_to_plate",
+        "copper_wire",
+        "iron_gear"
+      ],
+      "cost": {
+        "iron:INGOT": 10
+      },
+      "description": "Presses ingots into plates, wire and gears (each needs research)."
+    },
+    {
+      "id": "assembler",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "circuit"
+      ],
+      "cost": {
+        "iron:PLATE": 10,
+        "gear:RAW": 4
+      },
+      "description": "Assembles circuits from plates and wire."
+    },
+    {
+      "id": "rolling_mill",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "ore_to_plate"
+      ],
+      "cost": {
+        "steel:PLATE": 6,
+        "gear:RAW": 10
+      },
+      "description": "Rolls ore straight into plates - no furnace needed."
+    },
+    {
+      "id": "chest",
+      "kind": "chest",
+      "inputSize": 0,
+      "outputSize": 0,
+      "recipes": [],
+      "cost": {
+        "iron:INGOT": 2
+      },
+      "description": "Stores items. Nothing in a chest counts for anything."
+    },
+    {
+      "id": "belt",
+      "kind": "belt",
+      "inputSize": 0,
+      "outputSize": 0,
+      "recipes": [],
+      "cost": {
+        "iron:INGOT": 1
+      },
+      "description": "Moves one item at a time between neighbours.",
+      "baseTime": 5
+    },
+    {
+      "id": "depot",
+      "kind": "depot",
+      "inputSize": 8,
+      "outputSize": 0,
+      "recipes": [],
+      "cost": {
+        "iron:INGOT": 4
+      },
+      "description": "Ships everything delivered to it: counts for milestones and contracts, fills the Stockpile."
+    },
+    {
+      "id": "lab",
+      "kind": "lab",
+      "inputSize": 8,
+      "outputSize": 0,
+      "recipes": [],
+      "cost": {
+        "iron:INGOT": 8
+      },
+      "description": "Consumes only the items the selected research needs and turns them into research progress."
+    }
+  ]
+}

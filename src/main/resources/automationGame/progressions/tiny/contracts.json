@@ -1,0 +1,12 @@
+{
+  "pool": [
+    "iron:INGOT"
+  ],
+  "minAmount": 10,
+  "maxAmount": 15,
+  "durationTicks": 1500,
+  "rewardPerItem": {
+    "iron:INGOT": 1
+  },
+  "finalMessage": "TINY EXAMPLE COMPLETE"
+}

@@ -1,0 +1,31 @@
+{
+  "pool": [
+    "iron:PLATE",
+    "copper:WIRE",
+    "gear:RAW",
+    "circuit:RAW",
+    "steel:PLATE",
+    "coal:CHUNK",
+    "glass:PANE",
+    "concrete:RAW",
+    "gold:WIRE",
+    "processor:RAW",
+    "advanced_circuit:RAW",
+    "motor:RAW",
+    "frame:RAW",
+    "titanium:PLATE",
+    "fuel:RAW",
+    "solar_panel:RAW",
+    "battery:RAW",
+    "rocket_part:RAW",
+    "laser:RAW",
+    "guidance:RAW"
+  ],
+  "minAmount": 10,
+  "maxAmount": 25,
+  "durationTicks": 8000,
+  "rewardPerItem": {
+    "steel:PLATE": 1
+  },
+  "finalMessage": "ORBIT AND BEYOND - EVERY PRODUCT LINE PROVEN - FINAL VICTORY"
+}

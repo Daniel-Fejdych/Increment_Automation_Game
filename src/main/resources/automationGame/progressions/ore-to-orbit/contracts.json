@@ -1,0 +1,16 @@
+{
+  "pool": [
+    "iron:PLATE",
+    "copper:WIRE",
+    "gear:RAW",
+    "circuit:RAW",
+    "steel:PLATE"
+  ],
+  "minAmount": 20,
+  "maxAmount": 40,
+  "durationTicks": 3000,
+  "rewardPerItem": {
+    "iron:INGOT": 1
+  },
+  "finalMessage": "EVERY PRODUCT AUTOMATED - FINAL VICTORY"
+}

@@ -1,0 +1,330 @@
+{
+  "items": [
+    {
+      "id": "iron",
+      "name": "Iron",
+      "maxStack": 100,
+      "tags": [
+        "Smeltable",
+        "Can be made into plates"
+      ],
+      "states": [
+        "ORE",
+        "INGOT",
+        "PLATE"
+      ]
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "maxStack": 100,
+      "tags": [
+        "Smeltable"
+      ],
+      "states": [
+        "ORE",
+        "INGOT",
+        "WIRE"
+      ]
+    },
+    {
+      "id": "coal",
+      "name": "Coal",
+      "maxStack": 100,
+      "tags": [
+        "Fuel",
+        "Can be crushed"
+      ],
+      "states": [
+        "ORE",
+        "DUST",
+        "CHUNK"
+      ]
+    },
+    {
+      "id": "stone",
+      "name": "Stone",
+      "maxStack": 200,
+      "tags": [
+        "Can be crushed"
+      ],
+      "states": [
+        "ORE",
+        "DUST"
+      ]
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "maxStack": 200,
+      "tags": [],
+      "states": [
+        "ORE"
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "maxStack": 100,
+      "tags": [
+        "Smeltable"
+      ],
+      "states": [
+        "ORE",
+        "INGOT",
+        "WIRE"
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "maxStack": 100,
+      "tags": [
+        "Smeltable"
+      ],
+      "states": [
+        "ORE",
+        "INGOT",
+        "WIRE"
+      ]
+    },
+    {
+      "id": "titanium",
+      "name": "Titanium",
+      "maxStack": 100,
+      "tags": [
+        "Can be made into plates"
+      ],
+      "states": [
+        "ORE",
+        "INGOT",
+        "PLATE"
+      ]
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "maxStack": 100,
+      "tags": [
+        "Can be cut"
+      ],
+      "states": [
+        "ORE",
+        "GEM"
+      ]
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "maxStack": 100,
+      "tags": [
+        "Can be cut",
+        "Can be crushed"
+      ],
+      "states": [
+        "ORE",
+        "GEM",
+        "DUST"
+      ]
+    },
+    {
+      "id": "glass",
+      "name": "Glass",
+      "maxStack": 100,
+      "tags": [],
+      "states": [
+        "MOLTEN",
+        "PANE",
+        "ROD"
+      ]
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "maxStack": 100,
+      "tags": [
+        "Can be made into plates"
+      ],
+      "states": [
+        "INGOT",
+        "PLATE"
+      ]
+    },
+    {
+      "id": "gear",
+      "name": "Gear",
+      "maxStack": 100,
+      "tags": [
+        "Machine part"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "circuit",
+      "name": "Circuit",
+      "maxStack": 100,
+      "tags": [
+        "Machine part"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "advanced_circuit",
+      "name": "Advanced circuit",
+      "maxStack": 100,
+      "tags": [
+        "Machine part"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "processor",
+      "name": "Processor",
+      "maxStack": 100,
+      "tags": [
+        "Machine part"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "concrete",
+      "name": "Concrete",
+      "maxStack": 200,
+      "tags": [
+        "Building material"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "motor",
+      "name": "Motor",
+      "maxStack": 100,
+      "tags": [
+        "Machine part"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "frame",
+      "name": "Frame",
+      "maxStack": 100,
+      "tags": [
+        "Machine part"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "drill_head",
+      "name": "Drill head",
+      "maxStack": 100,
+      "tags": [
+        "Machine part"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "laser",
+      "name": "Laser",
+      "maxStack": 100,
+      "tags": [
+        "Machine part"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "fuel",
+      "name": "Fuel",
+      "maxStack": 100,
+      "tags": [
+        "Fuel"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "solar_panel",
+      "name": "Solar panel",
+      "maxStack": 100,
+      "tags": [
+        "Machine part"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "battery",
+      "name": "Battery",
+      "maxStack": 100,
+      "tags": [
+        "Machine part"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "rocket_part",
+      "name": "Rocket part",
+      "maxStack": 100,
+      "tags": [
+        "Spacecraft part"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "guidance",
+      "name": "Guidance unit",
+      "maxStack": 100,
+      "tags": [
+        "Spacecraft part"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "satellite",
+      "name": "Satellite",
+      "maxStack": 20,
+      "tags": [
+        "Spacecraft"
+      ],
+      "states": [
+        "RAW"
+      ]
+    },
+    {
+      "id": "station_module",
+      "name": "Station module",
+      "maxStack": 20,
+      "tags": [
+        "Spacecraft"
+      ],
+      "states": [
+        "RAW"
+      ]
+    }
+  ]
+}

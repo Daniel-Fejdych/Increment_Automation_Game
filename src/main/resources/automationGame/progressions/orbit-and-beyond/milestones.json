@@ -1,0 +1,781 @@
+{
+  "start": {
+    "machines": [
+      "miner",
+      "furnace",
+      "chest",
+      "belt",
+      "depot",
+      "lab"
+    ],
+    "recipes": [
+      "universal_smelting"
+    ],
+    "items": [
+      "iron"
+    ],
+    "plots": [
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "stockpile": {
+      "iron:INGOT": 40
+    },
+    "message": "Orbit and Beyond: a long campaign. 40 iron ingots and a 16x16 plot. Mine, smelt, ship - and research everything."
+  },
+  "milestones": [
+    {
+      "id": "first_ingots",
+      "name": "First ingots",
+      "text": "Ship iron ingots through a depot.",
+      "requires": {
+        "iron:INGOT": 20
+      },
+      "rewards": {
+        "plots": [
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "stockpile": {
+          "iron:INGOT": 30
+        },
+        "message": "Land to the east. Build a lab and research basic_metallurgy."
+      }
+    },
+    {
+      "id": "pressing_on",
+      "name": "Pressing on",
+      "text": "Research basic metallurgy and ship plates.",
+      "requires": {
+        "iron:PLATE": 40
+      },
+      "rewards": {
+        "items": [
+          "copper"
+        ],
+        "plots": [
+          [
+            0,
+            -2,
+            -1
+          ],
+          [
+            0,
+            -2,
+            0
+          ]
+        ],
+        "stockpile": {
+          "iron:PLATE": 20
+        },
+        "message": "Copper ore found to the west."
+      }
+    },
+    {
+      "id": "copper_age",
+      "name": "Copper age",
+      "text": "Smelt copper and draw wire.",
+      "requires": {
+        "copper:WIRE": 60,
+        "iron:PLATE": 80
+      },
+      "rewards": {
+        "plots": [
+          [
+            0,
+            -1,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "stockpile": {
+          "iron:INGOT": 40
+        },
+        "message": "More land to the north."
+      }
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "text": "Assemble circuits.",
+      "requires": {
+        "circuit:RAW": 40,
+        "gear:RAW": 60
+      },
+      "rewards": {
+        "items": [
+          "coal"
+        ],
+        "plots": [
+          [
+            0,
+            2,
+            -1
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ],
+        "stockpile": {
+          "iron:PLATE": 40,
+          "gear:RAW": 10
+        },
+        "message": "Coal seams to the east."
+      }
+    },
+    {
+      "id": "coking",
+      "name": "Coking",
+      "text": "Crush coal and bake coke.",
+      "requires": {
+        "coal:CHUNK": 60,
+        "circuit:RAW": 80
+      },
+      "rewards": {
+        "items": [
+          "stone",
+          "sand"
+        ],
+        "plots": [
+          [
+            0,
+            -2,
+            1
+          ],
+          [
+            0,
+            -1,
+            2
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "message": "Stone and sand deposits uncovered."
+      }
+    },
+    {
+      "id": "steel_age",
+      "name": "Steel age",
+      "text": "Alloy steel in a blast furnace.",
+      "requires": {
+        "steel:PLATE": 80,
+        "gear:RAW": 120
+      },
+      "rewards": {
+        "plots": [
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "stockpile": {
+          "steel:PLATE": 20
+        },
+        "message": "A second floor (y=1) opens above the starting plots."
+      }
+    },
+    {
+      "id": "glassworks",
+      "name": "Glassworks",
+      "text": "Melt sand into glass and cast concrete.",
+      "requires": {
+        "glass:PANE": 60,
+        "concrete:RAW": 80,
+        "steel:PLATE": 120
+      },
+      "rewards": {
+        "items": [
+          "gold"
+        ],
+        "plots": [
+          [
+            0,
+            -3,
+            -1
+          ],
+          [
+            0,
+            -3,
+            0
+          ],
+          [
+            0,
+            -3,
+            1
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "message": "Gold veins to the west."
+      }
+    },
+    {
+      "id": "precious_metals",
+      "name": "Precious metals",
+      "text": "Draw gold wire.",
+      "requires": {
+        "gold:WIRE": 90,
+        "glass:PANE": 120
+      },
+      "rewards": {
+        "items": [
+          "silver"
+        ],
+        "plots": [
+          [
+            0,
+            -1,
+            -2
+          ],
+          [
+            0,
+            0,
+            -2
+          ],
+          [
+            0,
+            1,
+            -2
+          ],
+          [
+            0,
+            2,
+            -2
+          ]
+        ],
+        "stockpile": {
+          "circuit:RAW": 20
+        },
+        "message": "Silver veins to the south."
+      }
+    },
+    {
+      "id": "microelectronics",
+      "name": "Microelectronics",
+      "text": "Build processors and advanced circuits.",
+      "requires": {
+        "processor:RAW": 60,
+        "advanced_circuit:RAW": 60
+      },
+      "rewards": {
+        "plots": [
+          [
+            0,
+            3,
+            -1
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            3,
+            2
+          ],
+          [
+            1,
+            -1,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "stockpile": {
+          "processor:RAW": 10
+        }
+      }
+    },
+    {
+      "id": "mechanics",
+      "name": "Mechanics",
+      "text": "Fabricate motors and frames.",
+      "requires": {
+        "motor:RAW": 60,
+        "frame:RAW": 60,
+        "concrete:RAW": 200
+      },
+      "rewards": {
+        "items": [
+          "titanium"
+        ],
+        "plots": [
+          [
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            0,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            0,
+            0
+          ]
+        ],
+        "message": "Titanium ore in a basement level (y=-1) below the start."
+      }
+    },
+    {
+      "id": "titanium",
+      "name": "Titanium",
+      "text": "Smelt titanium in the blast furnace.",
+      "requires": {
+        "titanium:PLATE": 120,
+        "motor:RAW": 120
+      },
+      "rewards": {
+        "items": [
+          "diamond",
+          "ruby"
+        ],
+        "plots": [
+          [
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            1,
+            0
+          ],
+          [
+            -1,
+            -2,
+            -1
+          ],
+          [
+            -1,
+            -2,
+            0
+          ]
+        ],
+        "stockpile": {
+          "titanium:PLATE": 20
+        },
+        "message": "Diamond and ruby deposits in the basement."
+      }
+    },
+    {
+      "id": "gems",
+      "name": "Gems",
+      "text": "Cut gems into drill heads and lasers.",
+      "requires": {
+        "drill_head:RAW": 30,
+        "laser:RAW": 30
+      },
+      "rewards": {
+        "plots": [
+          [
+            0,
+            -2,
+            2
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            3,
+            -2
+          ],
+          [
+            0,
+            -3,
+            -2
+          ],
+          [
+            0,
+            -3,
+            2
+          ]
+        ],
+        "stockpile": {
+          "steel:PLATE": 100
+        }
+      }
+    },
+    {
+      "id": "mass_production",
+      "name": "Mass production",
+      "text": "Prove the basic lines scale.",
+      "requires": {
+        "iron:PLATE": 600,
+        "copper:WIRE": 600,
+        "gear:RAW": 400,
+        "circuit:RAW": 300
+      },
+      "rewards": {
+        "plots": [
+          [
+            1,
+            -2,
+            -1
+          ],
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            -2,
+            1
+          ],
+          [
+            1,
+            2,
+            -1
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "stockpile": {
+          "gear:RAW": 100,
+          "circuit:RAW": 100
+        }
+      }
+    },
+    {
+      "id": "energy",
+      "name": "Energy",
+      "text": "Refine fuel, build solar panels and batteries.",
+      "requires": {
+        "fuel:RAW": 200,
+        "solar_panel:RAW": 60,
+        "battery:RAW": 60
+      },
+      "rewards": {
+        "plots": [
+          [
+            -1,
+            -1,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            -1,
+            -2,
+            1
+          ],
+          [
+            0,
+            -1,
+            3
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "first_rocket",
+      "name": "First rocket",
+      "text": "Assemble rocket parts and guidance units.",
+      "requires": {
+        "rocket_part:RAW": 40,
+        "guidance:RAW": 20,
+        "fuel:RAW": 400
+      },
+      "rewards": {
+        "plots": [
+          [
+            1,
+            -1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            -1,
+            -2
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            1,
+            -2
+          ]
+        ],
+        "stockpile": {
+          "rocket_part:RAW": 10
+        }
+      }
+    },
+    {
+      "id": "satellites",
+      "name": "Satellites",
+      "text": "Launch satellites.",
+      "requires": {
+        "satellite:RAW": 10,
+        "rocket_part:RAW": 100
+      },
+      "rewards": {
+        "plots": [
+          [
+            0,
+            4,
+            -1
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            -4,
+            -1
+          ],
+          [
+            0,
+            -4,
+            0
+          ],
+          [
+            0,
+            -4,
+            1
+          ]
+        ],
+        "message": "The first satellites are in orbit."
+      }
+    },
+    {
+      "id": "station",
+      "name": "Space station",
+      "text": "Assemble station modules.",
+      "requires": {
+        "station_module:RAW": 8,
+        "satellite:RAW": 20,
+        "solar_panel:RAW": 200
+      },
+      "rewards": {
+        "plots": [
+          [
+            -1,
+            -1,
+            -2
+          ],
+          [
+            -1,
+            0,
+            -2
+          ],
+          [
+            -1,
+            1,
+            -2
+          ],
+          [
+            -1,
+            2,
+            -1
+          ],
+          [
+            -1,
+            2,
+            0
+          ],
+          [
+            -1,
+            2,
+            1
+          ]
+        ],
+        "stockpile": {
+          "station_module:RAW": 2
+        }
+      }
+    },
+    {
+      "id": "orbit_and_beyond",
+      "name": "Orbit and beyond",
+      "text": "Complete the orbital shipyard.",
+      "requires": {
+        "station_module:RAW": 30,
+        "satellite:RAW": 50,
+        "rocket_part:RAW": 300,
+        "fuel:RAW": 1500,
+        "processor:RAW": 400
+      },
+      "rewards": {
+        "plots": [
+          [
+            1,
+            -3,
+            -1
+          ],
+          [
+            1,
+            -3,
+            0
+          ],
+          [
+            1,
+            -3,
+            1
+          ],
+          [
+            1,
+            3,
+            -1
+          ],
+          [
+            1,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            1
+          ]
+        ],
+        "message": "The shipyard is complete. Contracts will test every product line."
+      }
+    }
+  ]
+}

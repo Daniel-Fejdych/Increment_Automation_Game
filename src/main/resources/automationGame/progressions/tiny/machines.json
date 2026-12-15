@@ -1,0 +1,59 @@
+{
+  "machines": [
+    {
+      "id": "miner",
+      "kind": "producer",
+      "outputSize": 8,
+      "baseTime": 10,
+      "cost": {
+        "iron:INGOT": 3
+      },
+      "description": "Mines one ore every 10 ticks."
+    },
+    {
+      "id": "furnace",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "smelting"
+      ],
+      "cost": {
+        "iron:INGOT": 4
+      },
+      "description": "Smelts ore into ingots."
+    },
+    {
+      "id": "belt",
+      "kind": "belt",
+      "baseTime": 5,
+      "cost": {
+        "iron:INGOT": 1
+      }
+    },
+    {
+      "id": "chest",
+      "kind": "chest",
+      "cost": {
+        "iron:INGOT": 1
+      }
+    },
+    {
+      "id": "depot",
+      "kind": "depot",
+      "inputSize": 8,
+      "cost": {
+        "iron:INGOT": 2
+      },
+      "description": "Ships everything delivered to it."
+    },
+    {
+      "id": "lab",
+      "kind": "lab",
+      "inputSize": 8,
+      "cost": {
+        "iron:INGOT": 3
+      },
+      "description": "Consumes the items the selected research needs."
+    }
+  ]
+}
