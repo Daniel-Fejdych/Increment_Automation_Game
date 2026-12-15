@@ -1,0 +1,234 @@
+{
+  "research": [
+    {
+      "id": "basic_metallurgy",
+      "name": "Basic metallurgy",
+      "text": "Presses turn ingots into plates; hotter furnaces.",
+      "cost": {
+        "iron:INGOT": 10
+      },
+      "rewards": {
+        "machines": [
+          "press"
+        ],
+        "recipes": [
+          "ingot_to_plate"
+        ],
+        "maxTier": {
+          "furnace": 2
+        }
+      }
+    },
+    {
+      "id": "wire_drawing",
+      "name": "Wire drawing",
+      "text": "The press can draw copper ingots into wire.",
+      "cost": {
+        "iron:PLATE": 10
+      },
+      "requires": [
+        "basic_metallurgy"
+      ],
+      "rewards": {
+        "recipes": [
+          "copper_wire"
+        ],
+        "maxTier": {
+          "press": 2
+        }
+      }
+    },
+    {
+      "id": "gears",
+      "name": "Gears",
+      "text": "The press can cut plates into gears.",
+      "cost": {
+        "iron:PLATE": 10
+      },
+      "requires": [
+        "basic_metallurgy"
+      ],
+      "rewards": {
+        "recipes": [
+          "iron_gear"
+        ]
+      }
+    },
+    {
+      "id": "steelmaking",
+      "name": "Steelmaking",
+      "text": "Furnaces can alloy iron ingots and coal into steel.",
+      "cost": {
+        "iron:INGOT": 10,
+        "coal:ORE": 10
+      },
+      "requires": [
+        "basic_metallurgy"
+      ],
+      "rewards": {
+        "recipes": [
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "text": "A new building, the assembler, makes circuits from plates and wire.",
+      "cost": {
+        "copper:WIRE": 20,
+        "gear:RAW": 5
+      },
+      "requires": [
+        "wire_drawing",
+        "gears"
+      ],
+      "rewards": {
+        "machines": [
+          "assembler"
+        ],
+        "recipes": [
+          "circuit"
+        ]
+      }
+    },
+    {
+      "id": "fast_belts",
+      "name": "Fast belts",
+      "text": "Tier 2 belts move twice as fast.",
+      "cost": {
+        "gear:RAW": 10
+      },
+      "requires": [
+        "gears"
+      ],
+      "rewards": {
+        "beltTier": 2
+      }
+    },
+    {
+      "id": "logistics",
+      "name": "Logistics",
+      "text": "Bigger chests and bigger drills.",
+      "cost": {
+        "gear:RAW": 10,
+        "iron:PLATE": 10
+      },
+      "requires": [
+        "gears"
+      ],
+      "rewards": {
+        "chestSlots": 16,
+        "maxTier": {
+          "miner": 2
+        }
+      }
+    },
+    {
+      "id": "induction_smelting",
+      "name": "Induction smelting",
+      "text": "Every furnace works twice as fast: one furnace now keeps up with more miners.",
+      "cost": {
+        "circuit:RAW": 10
+      },
+      "requires": [
+        "electronics"
+      ],
+      "rewards": {
+        "speed": {
+          "furnace": 2.0
+        },
+        "maxTier": {
+          "furnace": 3
+        }
+      }
+    },
+    {
+      "id": "rolling_mill",
+      "name": "Rolling mill",
+      "text": "Rolls ore straight into plates - the furnace step disappears from plate lines.",
+      "cost": {
+        "steel:PLATE": 10,
+        "gear:RAW": 10
+      },
+      "requires": [
+        "steelmaking",
+        "induction_smelting"
+      ],
+      "rewards": {
+        "machines": [
+          "rolling_mill"
+        ],
+        "recipes": [
+          "ore_to_plate"
+        ]
+      }
+    },
+    {
+      "id": "precision_tools",
+      "name": "Precision tools",
+      "text": "Presses and assemblers work faster and reach higher tiers.",
+      "cost": {
+        "circuit:RAW": 20,
+        "steel:PLATE": 10
+      },
+      "requires": [
+        "rolling_mill"
+      ],
+      "rewards": {
+        "speed": {
+          "press": 1.5,
+          "assembler": 1.5
+        },
+        "maxTier": {
+          "press": 4,
+          "assembler": 3
+        }
+      }
+    },
+    {
+      "id": "express_belts",
+      "name": "Express belts",
+      "text": "Tier 3 belts and a general belt speed bonus.",
+      "cost": {
+        "gear:RAW": 20,
+        "circuit:RAW": 10
+      },
+      "requires": [
+        "fast_belts",
+        "electronics"
+      ],
+      "rewards": {
+        "beltTier": 3,
+        "speed": {
+          "belt": 1.5
+        }
+      }
+    },
+    {
+      "id": "automation_mastery",
+      "name": "Automation mastery",
+      "text": "Everything runs 50% faster and every machine reaches its top tier.",
+      "cost": {
+        "circuit:RAW": 30,
+        "steel:PLATE": 30
+      },
+      "requires": [
+        "precision_tools",
+        "express_belts"
+      ],
+      "rewards": {
+        "speed": {
+          "*": 1.5
+        },
+        "maxTier": {
+          "furnace": 5,
+          "press": 5,
+          "assembler": 5,
+          "miner": 4,
+          "rolling_mill": 3
+        }
+      }
+    }
+  ]
+}

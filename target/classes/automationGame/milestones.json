@@ -1,0 +1,247 @@
+{
+  "start": {
+    "machines": [
+      "miner",
+      "furnace",
+      "chest",
+      "belt",
+      "depot",
+      "lab"
+    ],
+    "recipes": [
+      "universal_smelting"
+    ],
+    "items": [
+      "iron"
+    ],
+    "plots": [
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "stockpile": {
+      "iron:INGOT": 40
+    },
+    "message": "You have 40 iron ingots and a 16x16 plot. Build a miner, a furnace and a depot; belt ore into the furnace and ingots into the depot."
+  },
+  "milestones": [
+    {
+      "id": "first_ingots",
+      "name": "First ingots",
+      "text": "Ship iron ingots through a depot.",
+      "requires": {
+        "iron:INGOT": 10
+      },
+      "rewards": {
+        "plots": [
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "stockpile": {
+          "iron:INGOT": 20
+        },
+        "message": "Land to the east. Build a LAB next, feed it ingots and research basic_metallurgy."
+      }
+    },
+    {
+      "id": "pressing_on",
+      "name": "Pressing on",
+      "text": "Research basic metallurgy, build a press and ship plates.",
+      "requires": {
+        "iron:PLATE": 20
+      },
+      "rewards": {
+        "items": [
+          "copper"
+        ],
+        "plots": [
+          [
+            0,
+            -2,
+            -1
+          ],
+          [
+            0,
+            -2,
+            0
+          ]
+        ],
+        "stockpile": {
+          "iron:PLATE": 10
+        },
+        "message": "Copper ore discovered to the west."
+      }
+    },
+    {
+      "id": "wired",
+      "name": "Wired",
+      "text": "Draw copper wire.",
+      "requires": {
+        "copper:WIRE": 30,
+        "iron:PLATE": 40
+      },
+      "rewards": {
+        "items": [
+          "coal"
+        ],
+        "plots": [
+          [
+            0,
+            -1,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "message": "Coal seams found to the north."
+      }
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "text": "Assemble circuits.",
+      "requires": {
+        "circuit:RAW": 20,
+        "gear:RAW": 20
+      },
+      "rewards": {
+        "plots": [
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "stockpile": {
+          "iron:PLATE": 20
+        },
+        "message": "A second floor (layer y=1) is open above the starting plot."
+      }
+    },
+    {
+      "id": "steel_age",
+      "name": "Steel age",
+      "text": "Make steel and roll it into plates.",
+      "requires": {
+        "steel:PLATE": 30,
+        "circuit:RAW": 40
+      },
+      "rewards": {
+        "plots": [
+          [
+            0,
+            2,
+            -1
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            -2,
+            1
+          ]
+        ],
+        "stockpile": {
+          "steel:PLATE": 10
+        }
+      }
+    },
+    {
+      "id": "launch",
+      "name": "Launch",
+      "text": "Ship the parts of the launch vehicle.",
+      "requires": {
+        "circuit:RAW": 100,
+        "steel:PLATE": 80,
+        "gear:RAW": 80,
+        "copper:WIRE": 100
+      },
+      "rewards": {
+        "plots": [
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            -1,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "message": "The launch vehicle is complete."
+      }
+    }
+  ]
+}

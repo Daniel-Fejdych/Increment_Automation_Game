@@ -1,0 +1,19 @@
+{
+  "recipes": [
+    {
+      "id": "smelting",
+      "inputs": [
+        {
+          "tag": "Smeltable",
+          "state": "ORE",
+          "amount": 1
+        }
+      ],
+      "stateTransform": {
+        "from": "ORE",
+        "to": "INGOT"
+      },
+      "craftTime": 30
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "start": {
+    "machines": [
+      "miner",
+      "furnace",
+      "belt",
+      "chest",
+      "depot",
+      "lab"
+    ],
+    "recipes": [
+      "smelting"
+    ],
+    "items": [
+      "iron"
+    ],
+    "plots": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "stockpile": {
+      "iron:INGOT": 20
+    },
+    "message": "One 8x8 plot and 20 iron ingots. Mine, smelt, ship."
+  },
+  "milestones": [
+    {
+      "id": "first_ingots",
+      "name": "First ingots",
+      "text": "Ship five iron ingots.",
+      "requires": {
+        "iron:INGOT": 5
+      },
+      "rewards": {
+        "plots": [
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "stockpile": {
+          "iron:INGOT": 10
+        },
+        "message": "Land to the east. Research 'hot_furnaces' with a lab."
+      }
+    },
+    {
+      "id": "ingot_rush",
+      "name": "Ingot rush",
+      "text": "Ship twenty more.",
+      "requires": {
+        "iron:INGOT": 25
+      },
+      "rewards": {
+        "plots": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "message": "That is the whole example campaign."
+      }
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "recipes": [
+    {
+      "id": "universal_smelting",
+      "inputs": [
+        {
+          "state": "ORE",
+          "amount": 1,
+          "tag": "Smeltable"
+        }
+      ],
+      "craftTime": 40,
+      "stateTransform": {
+        "from": "ORE",
+        "to": "INGOT"
+      }
+    },
+    {
+      "id": "ingot_to_plate",
+      "inputs": [
+        {
+          "state": "INGOT",
+          "amount": 2,
+          "tag": "Can be made into plates"
+        }
+      ],
+      "craftTime": 30,
+      "stateTransform": {
+        "from": "INGOT",
+        "to": "PLATE"
+      }
+    },
+    {
+      "id": "iron_gear",
+      "inputs": [
+        {
+          "state": "PLATE",
+          "amount": 2,
+          "item": "iron"
+        }
+      ],
+      "craftTime": 30,
+      "outputs": {
+        "gear": {
+          "state": "RAW",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "copper_wire",
+      "inputs": [
+        {
+          "state": "INGOT",
+          "amount": 1,
+          "item": "copper"
+        }
+      ],
+      "craftTime": 20,
+      "outputs": {
+        "copper": {
+          "state": "WIRE",
+          "amount": 2
+        }
+      }
+    },
+    {
+      "id": "circuit",
+      "inputs": [
+        {
+          "state": "PLATE",
+          "amount": 1,
+          "item": "iron"
+        },
+        {
+          "state": "WIRE",
+          "amount": 3,
+          "item": "copper"
+        }
+      ],
+      "craftTime": 40,
+      "outputs": {
+        "circuit": {
+          "state": "RAW",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "crushing",
+      "inputs": [
+        {
+          "state": "ORE",
+          "amount": 1,
+          "tag": "Can be crushed"
+        }
+      ],
+      "craftTime": 20,
+      "stateTransform": {
+        "from": "ORE",
+        "to": "DUST"
+      }
+    },
+    {
+      "id": "coke",
+      "inputs": [
+        {
+          "state": "DUST",
+          "amount": 2,
+          "item": "coal"
+        }
+      ],
+      "craftTime": 30,
+      "outputs": {
+        "coal": {
+          "state": "CHUNK",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "steel",
+      "inputs": [
+        {
+          "state": "INGOT",
+          "amount": 2,
+          "item": "iron"
+        },
+        {
+          "state": "CHUNK",
+          "amount": 1,
+          "item": "coal"
+        }
+      ],
+      "craftTime": 60,
+      "outputs": {
+        "steel": {
+          "state": "INGOT",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "ore_to_plate",
+      "inputs": [
+        {
+          "state": "ORE",
+          "amount": 2,
+          "tag": "Can be made into plates"
+        }
+      ],
+      "craftTime": 50,
+      "stateTransform": {
+        "from": "ORE",
+        "to": "PLATE"
+      }
+    },
+    {
+      "id": "glass_melting",
+      "inputs": [
+        {
+          "state": "ORE",
+          "amount": 2,
+          "item": "sand"
+        }
+      ],
+      "craftTime": 40,
+      "outputs": {
+        "glass": {
+          "state": "MOLTEN",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "glass_pane",
+      "inputs": [
+        {
+          "state": "MOLTEN",
+          "amount": 1,
+          "item": "glass"
+        }
+      ],
+      "craftTime": 30,
+      "stateTransform": {
+        "from": "MOLTEN",
+        "to": "PANE"
+      }
+    },
+    {
+      "id": "glass_rod",
+      "inputs": [
+        {
+          "state": "MOLTEN",
+          "amount": 1,
+          "item": "glass"
+        }
+      ],
+      "craftTime": 30,
+      "outputs": {
+        "glass": {
+          "state": "ROD",
+          "amount": 2
+        }
+      }
+    },
+    {
+      "id": "concrete",
+      "inputs": [
+        {
+          "state": "DUST",
+          "amount": 2,
+          "item": "stone"
+        },
+        {
+          "state": "ORE",
+          "amount": 1,
+          "item": "sand"
+        }
+      ],
+      "craftTime": 40,
+      "outputs": {
+        "concrete": {
+          "state": "RAW",
+          "amount": 2
+        }
+      }
+    },
+    {
+      "id": "gold_wire",
+      "inputs": [
+        {
+          "state": "INGOT",
+          "amount": 1,
+          "item": "gold"
+        }
+      ],
+      "craftTime": 30,
+      "outputs": {
+        "gold": {
+          "state": "WIRE",
+          "amount": 3
+        }
+      }
+    },
+    {
+      "id": "silver_wire",
+      "inputs": [
+        {
+          "state": "INGOT",
+          "amount": 1,
+          "item": "silver"
+        }
+      ],
+      "craftTime": 30,
+      "outputs": {
+        "silver": {
+          "state": "WIRE",
+          "amount": 3
+        }
+      }
+    },
+    {
+      "id": "processor",
+      "inputs": [
+        {
+          "state": "RAW",
+          "amount": 1,
+          "item": "circuit"
+        },
+        {
+          "state": "WIRE",
+          "amount": 2,
+          "item": "gold"
+        },
+        {
+          "state": "PANE",
+          "amount": 1,
+          "item": "glass"
+        }
+      ],
+      "craftTime": 60,
+      "outputs": {
+        "processor": {
+          "state": "RAW",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "advanced_circuit",
+      "inputs": [
+        {
+          "state": "RAW",
+          "amount": 2,
+          "item": "circuit"
+        },
+        {
+          "state": "WIRE",
+          "amount": 1,
+          "item": "silver"
+        }
+      ],
+      "craftTime": 50,
+      "outputs": {
+        "advanced_circuit": {
+          "state": "RAW",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "motor",
+      "inputs": [
+        {
+          "state": "RAW",
+          "amount": 2,
+          "item": "gear"
+        },
+        {
+          "state": "WIRE",
+          "amount": 3,
+          "item": "copper"
+        },
+        {
+          "state": "PLATE",
+          "amount": 1,
+          "item": "steel"
+        }
+      ],
+      "craftTime": 60,
+      "outputs": {
+        "motor": {
+          "state": "RAW",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "frame",
+      "inputs": [
+        {
+          "state": "PLATE",
+          "amount": 4,
+          "item": "steel"
+        },
+        {
+          "state": "RAW",
+          "amount": 2,
+          "item": "gear"
+        }
+      ],
+      "craftTime": 60,
+      "outputs": {
+        "frame": {
+          "state": "RAW",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "titanium_smelting",
+      "inputs": [
+        {
+          "state": "ORE",
+          "amount": 1,
+          "item": "titanium"
+        },
+        {
+          "state": "CHUNK",
+          "amount": 1,
+          "item": "coal"
+        }
+      ],
+      "craftTime": 80,
+      "outputs": {
+        "titanium": {
+          "state": "INGOT",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "gem_cutting",
+      "inputs": [
+        {
+          "state": "ORE",
+          "amount": 1,
+          "tag": "Can be cut"
+        }
+      ],
+      "craftTime": 60,
+      "stateTransform": {
+        "from": "ORE",
+        "to": "GEM"
+      }
+    },
+    {
+      "id": "laser",
+      "inputs": [
+        {
+          "state": "GEM",
+          "amount": 1,
+          "item": "ruby"
+        },
+        {
+          "state": "RAW",
+          "amount": 2,
+          "item": "processor"
+        },
+        {
+          "state": "ROD",
+          "amount": 1,
+          "item": "glass"
+        }
+      ],
+      "craftTime": 80,
+      "outputs": {
+        "laser": {
+          "state": "RAW",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "drill_head",
+      "inputs": [
+        {
+          "state": "GEM",
+          "amount": 1,
+          "item": "diamond"
+        },
+        {
+          "state": "PLATE",
+          "amount": 2,
+          "item": "steel"
+        }
+      ],
+      "craftTime": 60,
+      "outputs": {
+        "drill_head": {
+          "state": "RAW",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "refining",
+      "inputs": [
+        {
+          "state": "DUST",
+          "amount": 3,
+          "item": "coal"
+        }
+      ],
+      "craftTime": 60,
+      "outputs": {
+        "fuel": {
+          "state": "RAW",
+          "amount": 2
+        }
+      }
+    },
+    {
+      "id": "solar_panel",
+      "inputs": [
+        {
+          "state": "PANE",
+          "amount": 2,
+          "item": "glass"
+        },
+        {
+          "state": "WIRE",
+          "amount": 2,
+          "item": "silver"
+        },
+        {
+          "state": "RAW",
+          "amount": 1,
+          "item": "circuit"
+        }
+      ],
+      "craftTime": 80,
+      "outputs": {
+        "solar_panel": {
+          "state": "RAW",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "battery",
+      "inputs": [
+        {
+          "state": "PLATE",
+          "amount": 2,
+          "item": "iron"
+        },
+        {
+          "state": "WIRE",
+          "amount": 2,
+          "item": "silver"
+        },
+        {
+          "state": "DUST",
+          "amount": 1,
+          "item": "ruby"
+        }
+      ],
+      "craftTime": 60,
+      "outputs": {
+        "battery": {
+          "state": "RAW",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "rocket_part",
+      "inputs": [
+        {
+          "state": "RAW",
+          "amount": 2,
+          "item": "frame"
+        },
+        {
+          "state": "RAW",
+          "amount": 1,
+          "item": "motor"
+        },
+        {
+          "state": "PLATE",
+          "amount": 4,
+          "item": "titanium"
+        }
+      ],
+      "craftTime": 120,
+      "outputs": {
+        "rocket_part": {
+          "state": "RAW",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "guidance",
+      "inputs": [
+        {
+          "state": "RAW",
+          "amount": 2,
+          "item": "processor"
+        },
+        {
+          "state": "RAW",
+          "amount": 1,
+          "item": "advanced_circuit"
+        },
+        {
+          "state": "RAW",
+          "amount": 1,
+          "item": "laser"
+        }
+      ],
+      "craftTime": 100,
+      "outputs": {
+        "guidance": {
+          "state": "RAW",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "satellite",
+      "inputs": [
+        {
+          "state": "RAW",
+          "amount": 1,
+          "item": "rocket_part"
+        },
+        {
+          "state": "RAW",
+          "amount": 1,
+          "item": "guidance"
+        },
+        {
+          "state": "RAW",
+          "amount": 4,
+          "item": "solar_panel"
+        },
+        {
+          "state": "RAW",
+          "amount": 2,
+          "item": "battery"
+        }
+      ],
+      "craftTime": 200,
+      "outputs": {
+        "satellite": {
+          "state": "RAW",
+          "amount": 1
+        }
+      }
+    },
+    {
+      "id": "station_module",
+      "inputs": [
+        {
+          "state": "RAW",
+          "amount": 4,
+          "item": "rocket_part"
+        },
+        {
+          "state": "RAW",
+          "amount": 4,
+          "item": "frame"
+        },
+        {
+          "state": "RAW",
+          "amount": 2,
+          "item": "solar_panel"
+        },
+        {
+          "state": "RAW",
+          "amount": 1,
+          "item": "processor"
+        }
+      ],
+      "craftTime": 300,
+      "outputs": {
+        "station_module": {
+          "state": "RAW",
+          "amount": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": "iron",
+      "name": "Iron",
+      "maxStack": 100,
+      "tags": [
+        "Smeltable"
+      ],
+      "states": [
+        "ORE",
+        "INGOT"
+      ]
+    }
+  ]
+}

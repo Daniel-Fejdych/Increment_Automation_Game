@@ -1,0 +1,7 @@
+{
+  "id": "tiny",
+  "name": "Tiny Example",
+  "description": "The smallest possible progression: one ore, one recipe, two milestones, one research. A template for writing your own.",
+  "author": "Increment Automation Game",
+  "version": "1.0"
+}

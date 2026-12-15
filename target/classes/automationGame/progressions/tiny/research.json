@@ -1,0 +1,20 @@
+{
+  "research": [
+    {
+      "id": "hot_furnaces",
+      "name": "Hot furnaces",
+      "text": "Furnaces work twice as fast and reach tier 2.",
+      "cost": {
+        "iron:INGOT": 5
+      },
+      "rewards": {
+        "speed": {
+          "furnace": 2.0
+        },
+        "maxTier": {
+          "furnace": 2
+        }
+      }
+    }
+  ]
+}

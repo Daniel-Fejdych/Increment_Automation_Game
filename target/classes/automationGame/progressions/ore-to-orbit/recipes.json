@@ -1,0 +1,127 @@
+{
+  "recipes": [
+    {
+      "id": "universal_smelting",
+      "inputs": [
+        {
+          "tag": "Smeltable",
+          "state": "ORE",
+          "amount": 1
+        }
+      ],
+      "stateTransform": {
+        "from": "ORE",
+        "to": "INGOT"
+      },
+      "craftTime": 40
+    },
+    {
+      "id": "ingot_to_plate",
+      "inputs": [
+        {
+          "tag": "Can be made into plates",
+          "state": "INGOT",
+          "amount": 2
+        }
+      ],
+      "stateTransform": {
+        "from": "INGOT",
+        "to": "PLATE"
+      },
+      "craftTime": 30
+    },
+    {
+      "id": "copper_wire",
+      "inputs": [
+        {
+          "item": "copper",
+          "state": "INGOT",
+          "amount": 1
+        }
+      ],
+      "outputs": {
+        "copper": {
+          "state": "WIRE",
+          "amount": 2
+        }
+      },
+      "craftTime": 20
+    },
+    {
+      "id": "iron_gear",
+      "inputs": [
+        {
+          "item": "iron",
+          "state": "PLATE",
+          "amount": 2
+        }
+      ],
+      "outputs": {
+        "gear": {
+          "state": "RAW",
+          "amount": 1
+        }
+      },
+      "craftTime": 30
+    },
+    {
+      "id": "circuit",
+      "inputs": [
+        {
+          "item": "iron",
+          "state": "PLATE",
+          "amount": 1
+        },
+        {
+          "item": "copper",
+          "state": "WIRE",
+          "amount": 3
+        }
+      ],
+      "outputs": {
+        "circuit": {
+          "state": "RAW",
+          "amount": 1
+        }
+      },
+      "craftTime": 40
+    },
+    {
+      "id": "steel",
+      "inputs": [
+        {
+          "item": "iron",
+          "state": "INGOT",
+          "amount": 2
+        },
+        {
+          "item": "coal",
+          "state": "ORE",
+          "amount": 1
+        }
+      ],
+      "outputs": {
+        "steel": {
+          "state": "INGOT",
+          "amount": 1
+        }
+      },
+      "craftTime": 60
+    },
+    {
+      "id": "ore_to_plate",
+      "inputs": [
+        {
+          "tag": "Can be made into plates",
+          "state": "ORE",
+          "amount": 2
+        }
+      ],
+      "stateTransform": {
+        "from": "ORE",
+        "to": "PLATE"
+      },
+      "craftTime": 50
+    }
+  ]
+}

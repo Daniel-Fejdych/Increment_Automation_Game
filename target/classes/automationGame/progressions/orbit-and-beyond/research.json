@@ -1,0 +1,706 @@
+{
+  "research": [
+    {
+      "id": "basic_metallurgy",
+      "name": "Basic metallurgy",
+      "text": "Presses turn ingots into plates; hotter furnaces.",
+      "cost": {
+        "iron:INGOT": 15
+      },
+      "requires": [],
+      "rewards": {
+        "machines": [
+          "press"
+        ],
+        "recipes": [
+          "ingot_to_plate"
+        ],
+        "maxTier": {
+          "furnace": 2
+        }
+      }
+    },
+    {
+      "id": "wire_drawing",
+      "name": "Wire drawing",
+      "text": "The press draws copper ingots into wire.",
+      "cost": {
+        "iron:PLATE": 15
+      },
+      "requires": [
+        "basic_metallurgy"
+      ],
+      "rewards": {
+        "recipes": [
+          "copper_wire"
+        ],
+        "maxTier": {
+          "press": 2
+        }
+      }
+    },
+    {
+      "id": "gears",
+      "name": "Gears",
+      "text": "The press cuts plates into gears.",
+      "cost": {
+        "iron:PLATE": 15
+      },
+      "requires": [
+        "basic_metallurgy"
+      ],
+      "rewards": {
+        "recipes": [
+          "iron_gear"
+        ]
+      }
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "text": "The assembler makes circuits from plates and wire.",
+      "cost": {
+        "copper:WIRE": 30,
+        "gear:RAW": 10
+      },
+      "requires": [
+        "wire_drawing",
+        "gears"
+      ],
+      "rewards": {
+        "machines": [
+          "assembler"
+        ],
+        "recipes": [
+          "circuit"
+        ]
+      }
+    },
+    {
+      "id": "fast_belts",
+      "name": "Fast belts",
+      "text": "Tier 2 belts.",
+      "cost": {
+        "gear:RAW": 15
+      },
+      "requires": [
+        "gears"
+      ],
+      "rewards": {
+        "beltTier": 2
+      }
+    },
+    {
+      "id": "logistics",
+      "name": "Logistics",
+      "text": "Bigger chests, tier 2 miners.",
+      "cost": {
+        "gear:RAW": 15,
+        "iron:PLATE": 15
+      },
+      "requires": [
+        "gears"
+      ],
+      "rewards": {
+        "chestSlots": 16,
+        "maxTier": {
+          "miner": 2
+        }
+      }
+    },
+    {
+      "id": "crushing",
+      "name": "Crushing",
+      "text": "The crusher turns coal, stone and ruby ore into dust.",
+      "cost": {
+        "gear:RAW": 20,
+        "iron:PLATE": 20
+      },
+      "requires": [
+        "gears"
+      ],
+      "rewards": {
+        "machines": [
+          "crusher"
+        ],
+        "recipes": [
+          "crushing"
+        ]
+      }
+    },
+    {
+      "id": "coking",
+      "name": "Coking",
+      "text": "The kiln bakes coal dust into coke.",
+      "cost": {
+        "coal:DUST": 30,
+        "circuit:RAW": 10
+      },
+      "requires": [
+        "crushing",
+        "electronics"
+      ],
+      "rewards": {
+        "machines": [
+          "kiln"
+        ],
+        "recipes": [
+          "coke"
+        ]
+      }
+    },
+    {
+      "id": "blast_furnace",
+      "name": "Blast furnace",
+      "text": "Steel from iron ingots and coke.",
+      "cost": {
+        "coal:CHUNK": 30,
+        "gear:RAW": 30
+      },
+      "requires": [
+        "coking"
+      ],
+      "rewards": {
+        "machines": [
+          "blast_furnace"
+        ],
+        "recipes": [
+          "steel"
+        ]
+      }
+    },
+    {
+      "id": "induction_smelting",
+      "name": "Induction smelting",
+      "text": "Every furnace works twice as fast.",
+      "cost": {
+        "circuit:RAW": 20
+      },
+      "requires": [
+        "electronics"
+      ],
+      "rewards": {
+        "speed": {
+          "furnace": 2.0
+        },
+        "maxTier": {
+          "furnace": 3
+        }
+      }
+    },
+    {
+      "id": "rolling_mill",
+      "name": "Rolling mill",
+      "text": "Rolls ore straight into plates - no furnace needed.",
+      "cost": {
+        "steel:PLATE": 20,
+        "gear:RAW": 20
+      },
+      "requires": [
+        "blast_furnace",
+        "induction_smelting"
+      ],
+      "rewards": {
+        "machines": [
+          "rolling_mill"
+        ],
+        "recipes": [
+          "ore_to_plate"
+        ]
+      }
+    },
+    {
+      "id": "glassmaking",
+      "name": "Glassmaking",
+      "text": "The kiln melts sand; the press moulds panes, the kiln casts rods.",
+      "cost": {
+        "sand:ORE": 40,
+        "coal:CHUNK": 20
+      },
+      "requires": [
+        "coking"
+      ],
+      "rewards": {
+        "recipes": [
+          "glass_melting",
+          "glass_pane",
+          "glass_rod"
+        ]
+      }
+    },
+    {
+      "id": "concrete",
+      "name": "Concrete",
+      "text": "Gravel and sand become concrete.",
+      "cost": {
+        "stone:DUST": 40,
+        "glass:PANE": 10
+      },
+      "requires": [
+        "glassmaking"
+      ],
+      "rewards": {
+        "recipes": [
+          "concrete"
+        ]
+      }
+    },
+    {
+      "id": "precious_metals",
+      "name": "Precious metals",
+      "text": "Gold and silver wire.",
+      "cost": {
+        "gold:INGOT": 20,
+        "circuit:RAW": 20
+      },
+      "requires": [
+        "wire_drawing"
+      ],
+      "rewards": {
+        "recipes": [
+          "gold_wire",
+          "silver_wire"
+        ],
+        "maxTier": {
+          "press": 3
+        }
+      }
+    },
+    {
+      "id": "microelectronics",
+      "name": "Microelectronics",
+      "text": "The electronics plant makes processors.",
+      "cost": {
+        "gold:WIRE": 30,
+        "glass:PANE": 20
+      },
+      "requires": [
+        "precious_metals",
+        "glassmaking"
+      ],
+      "rewards": {
+        "machines": [
+          "electronics_plant"
+        ],
+        "recipes": [
+          "processor"
+        ]
+      }
+    },
+    {
+      "id": "advanced_circuits",
+      "name": "Advanced circuits",
+      "text": "Silver-wired circuits.",
+      "cost": {
+        "processor:RAW": 10,
+        "silver:WIRE": 20
+      },
+      "requires": [
+        "microelectronics"
+      ],
+      "rewards": {
+        "recipes": [
+          "advanced_circuit"
+        ]
+      }
+    },
+    {
+      "id": "fabrication",
+      "name": "Fabrication",
+      "text": "The fabricator builds motors and frames.",
+      "cost": {
+        "steel:PLATE": 30,
+        "circuit:RAW": 30
+      },
+      "requires": [
+        "blast_furnace",
+        "electronics"
+      ],
+      "rewards": {
+        "machines": [
+          "fabricator"
+        ],
+        "recipes": [
+          "motor",
+          "frame"
+        ]
+      }
+    },
+    {
+      "id": "titanium_smelting",
+      "name": "Titanium smelting",
+      "text": "The blast furnace smelts titanium with coke.",
+      "cost": {
+        "steel:PLATE": 40,
+        "coal:CHUNK": 40
+      },
+      "requires": [
+        "blast_furnace"
+      ],
+      "rewards": {
+        "recipes": [
+          "titanium_smelting"
+        ],
+        "maxTier": {
+          "blast_furnace": 2
+        }
+      }
+    },
+    {
+      "id": "express_belts",
+      "name": "Express belts",
+      "text": "Tier 3 belts and faster belts overall.",
+      "cost": {
+        "gear:RAW": 40,
+        "circuit:RAW": 20
+      },
+      "requires": [
+        "fast_belts",
+        "electronics"
+      ],
+      "rewards": {
+        "beltTier": 3,
+        "speed": {
+          "belt": 1.5
+        }
+      }
+    },
+    {
+      "id": "precision_tools",
+      "name": "Precision tools",
+      "text": "Presses and assemblers faster and at higher tiers.",
+      "cost": {
+        "steel:PLATE": 30,
+        "processor:RAW": 10
+      },
+      "requires": [
+        "rolling_mill",
+        "microelectronics"
+      ],
+      "rewards": {
+        "speed": {
+          "press": 1.5,
+          "assembler": 1.5
+        },
+        "maxTier": {
+          "press": 4,
+          "assembler": 3
+        }
+      }
+    },
+    {
+      "id": "gem_cutting",
+      "name": "Gem cutting",
+      "text": "The fabricator cuts diamonds and rubies.",
+      "cost": {
+        "motor:RAW": 10,
+        "titanium:PLATE": 20
+      },
+      "requires": [
+        "fabrication",
+        "titanium_smelting"
+      ],
+      "rewards": {
+        "recipes": [
+          "gem_cutting"
+        ]
+      }
+    },
+    {
+      "id": "lasers",
+      "name": "Lasers",
+      "text": "Ruby lasers from the electronics plant.",
+      "cost": {
+        "ruby:GEM": 10,
+        "advanced_circuit:RAW": 20
+      },
+      "requires": [
+        "gem_cutting",
+        "advanced_circuits"
+      ],
+      "rewards": {
+        "recipes": [
+          "laser"
+        ]
+      }
+    },
+    {
+      "id": "drilling",
+      "name": "Drilling",
+      "text": "Diamond drill heads; faster, better miners.",
+      "cost": {
+        "diamond:GEM": 10,
+        "steel:PLATE": 40
+      },
+      "requires": [
+        "gem_cutting"
+      ],
+      "rewards": {
+        "recipes": [
+          "drill_head"
+        ],
+        "maxTier": {
+          "miner": 3
+        },
+        "speed": {
+          "miner": 1.5
+        }
+      }
+    },
+    {
+      "id": "refining",
+      "name": "Refining",
+      "text": "The refinery turns coal dust into fuel.",
+      "cost": {
+        "concrete:RAW": 40,
+        "coal:DUST": 60
+      },
+      "requires": [
+        "concrete",
+        "crushing"
+      ],
+      "rewards": {
+        "machines": [
+          "refinery"
+        ],
+        "recipes": [
+          "refining"
+        ]
+      }
+    },
+    {
+      "id": "solar_power",
+      "name": "Solar power",
+      "text": "Solar panels from glass, silver and circuits.",
+      "cost": {
+        "glass:PANE": 40,
+        "silver:WIRE": 30
+      },
+      "requires": [
+        "microelectronics",
+        "glassmaking"
+      ],
+      "rewards": {
+        "recipes": [
+          "solar_panel"
+        ]
+      }
+    },
+    {
+      "id": "batteries",
+      "name": "Batteries",
+      "text": "Ruby-dust batteries.",
+      "cost": {
+        "ruby:DUST": 20,
+        "advanced_circuit:RAW": 10
+      },
+      "requires": [
+        "advanced_circuits",
+        "crushing"
+      ],
+      "rewards": {
+        "recipes": [
+          "battery"
+        ]
+      }
+    },
+    {
+      "id": "rocketry",
+      "name": "Rocketry",
+      "text": "The launch assembly builds rocket parts.",
+      "cost": {
+        "frame:RAW": 20,
+        "titanium:PLATE": 40,
+        "fuel:RAW": 50
+      },
+      "requires": [
+        "fabrication",
+        "titanium_smelting",
+        "refining"
+      ],
+      "rewards": {
+        "machines": [
+          "launch_assembly"
+        ],
+        "recipes": [
+          "rocket_part"
+        ]
+      }
+    },
+    {
+      "id": "guidance_systems",
+      "name": "Guidance systems",
+      "text": "Laser-guided navigation units.",
+      "cost": {
+        "laser:RAW": 10,
+        "processor:RAW": 30
+      },
+      "requires": [
+        "lasers",
+        "microelectronics"
+      ],
+      "rewards": {
+        "recipes": [
+          "guidance"
+        ]
+      }
+    },
+    {
+      "id": "satellites",
+      "name": "Satellites",
+      "text": "Complete satellites.",
+      "cost": {
+        "rocket_part:RAW": 10,
+        "solar_panel:RAW": 20,
+        "battery:RAW": 10
+      },
+      "requires": [
+        "rocketry",
+        "guidance_systems",
+        "solar_power",
+        "batteries"
+      ],
+      "rewards": {
+        "recipes": [
+          "satellite"
+        ],
+        "maxTier": {
+          "launch_assembly": 2
+        }
+      }
+    },
+    {
+      "id": "orbital_construction",
+      "name": "Orbital construction",
+      "text": "Station modules.",
+      "cost": {
+        "satellite:RAW": 3,
+        "frame:RAW": 40
+      },
+      "requires": [
+        "satellites"
+      ],
+      "rewards": {
+        "recipes": [
+          "station_module"
+        ],
+        "maxTier": {
+          "launch_assembly": 3
+        }
+      }
+    },
+    {
+      "id": "industrial_furnaces",
+      "name": "Industrial furnaces",
+      "text": "Blast furnaces twice as fast and tier 3.",
+      "cost": {
+        "processor:RAW": 20,
+        "coal:CHUNK": 60
+      },
+      "requires": [
+        "induction_smelting",
+        "blast_furnace"
+      ],
+      "rewards": {
+        "speed": {
+          "blast_furnace": 2.0
+        },
+        "maxTier": {
+          "blast_furnace": 3
+        }
+      }
+    },
+    {
+      "id": "deep_mining",
+      "name": "Deep mining",
+      "text": "Tier 4 miners, twice as fast.",
+      "cost": {
+        "drill_head:RAW": 10,
+        "motor:RAW": 20
+      },
+      "requires": [
+        "drilling"
+      ],
+      "rewards": {
+        "maxTier": {
+          "miner": 4
+        },
+        "speed": {
+          "miner": 2.0
+        }
+      }
+    },
+    {
+      "id": "clean_rooms",
+      "name": "Clean rooms",
+      "text": "The electronics plant works twice as fast.",
+      "cost": {
+        "advanced_circuit:RAW": 30,
+        "glass:PANE": 60
+      },
+      "requires": [
+        "advanced_circuits"
+      ],
+      "rewards": {
+        "speed": {
+          "electronics_plant": 2.0
+        },
+        "maxTier": {
+          "electronics_plant": 3
+        }
+      }
+    },
+    {
+      "id": "automation_mastery",
+      "name": "Automation mastery",
+      "text": "Everything 50% faster; top tiers everywhere.",
+      "cost": {
+        "processor:RAW": 60,
+        "motor:RAW": 40
+      },
+      "requires": [
+        "precision_tools",
+        "express_belts",
+        "industrial_furnaces"
+      ],
+      "rewards": {
+        "speed": {
+          "*": 1.5
+        },
+        "maxTier": {
+          "furnace": 5,
+          "press": 5,
+          "assembler": 5,
+          "crusher": 4,
+          "kiln": 4,
+          "blast_furnace": 5,
+          "rolling_mill": 4,
+          "electronics_plant": 5,
+          "fabricator": 5,
+          "refinery": 4,
+          "launch_assembly": 5,
+          "miner": 5
+        }
+      }
+    },
+    {
+      "id": "mass_drivers",
+      "name": "Mass drivers",
+      "text": "Fabricators and launch assemblies twice as fast.",
+      "cost": {
+        "rocket_part:RAW": 20,
+        "laser:RAW": 20
+      },
+      "requires": [
+        "orbital_construction",
+        "automation_mastery"
+      ],
+      "rewards": {
+        "speed": {
+          "fabricator": 2.0,
+          "launch_assembly": 2.0
+        }
+      }
+    }
+  ]
+}

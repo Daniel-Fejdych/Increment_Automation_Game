@@ -1,0 +1,224 @@
+{
+  "machines": [
+    {
+      "id": "miner",
+      "inputSize": 0,
+      "outputSize": 8,
+      "recipes": [],
+      "cost": {
+        "iron:INGOT": 5
+      },
+      "description": "Mines one ore of the chosen item every 10 ticks.",
+      "kind": "producer",
+      "baseTime": 10
+    },
+    {
+      "id": "furnace",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "universal_smelting"
+      ],
+      "cost": {
+        "iron:INGOT": 6
+      },
+      "description": "Smelts smeltable ore into ingots."
+    },
+    {
+      "id": "press",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "ingot_to_plate",
+        "copper_wire",
+        "iron_gear",
+        "gold_wire",
+        "silver_wire",
+        "glass_pane"
+      ],
+      "cost": {
+        "iron:INGOT": 10
+      },
+      "description": "Presses ingots into plates, wire and gears; moulds glass panes."
+    },
+    {
+      "id": "assembler",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "circuit"
+      ],
+      "cost": {
+        "iron:PLATE": 10,
+        "gear:RAW": 4
+      },
+      "description": "Assembles circuits."
+    },
+    {
+      "id": "crusher",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "crushing"
+      ],
+      "cost": {
+        "iron:PLATE": 8,
+        "gear:RAW": 2
+      },
+      "description": "Crushes coal, stone and ruby ore into dust."
+    },
+    {
+      "id": "kiln",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "coke",
+        "glass_melting",
+        "glass_rod",
+        "concrete"
+      ],
+      "cost": {
+        "iron:PLATE": 12
+      },
+      "description": "Bakes coke, melts sand into glass, casts rods and concrete."
+    },
+    {
+      "id": "blast_furnace",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "steel",
+        "titanium_smelting"
+      ],
+      "cost": {
+        "iron:PLATE": 20,
+        "gear:RAW": 10
+      },
+      "description": "Alloys steel from ingots and coke; smelts titanium."
+    },
+    {
+      "id": "rolling_mill",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "ore_to_plate"
+      ],
+      "cost": {
+        "steel:PLATE": 6,
+        "gear:RAW": 10
+      },
+      "description": "Rolls plate-able ore straight into plates."
+    },
+    {
+      "id": "electronics_plant",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "processor",
+        "advanced_circuit",
+        "laser",
+        "solar_panel",
+        "guidance"
+      ],
+      "cost": {
+        "circuit:RAW": 10,
+        "gear:RAW": 10,
+        "glass:PANE": 5
+      },
+      "description": "Builds processors, advanced circuits, lasers, solar panels and guidance units."
+    },
+    {
+      "id": "fabricator",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "motor",
+        "frame",
+        "gem_cutting",
+        "drill_head",
+        "battery"
+      ],
+      "cost": {
+        "steel:PLATE": 10,
+        "gear:RAW": 10,
+        "circuit:RAW": 5
+      },
+      "description": "Fabricates motors, frames, batteries, cut gems and drill heads."
+    },
+    {
+      "id": "refinery",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "refining"
+      ],
+      "cost": {
+        "steel:PLATE": 10,
+        "concrete:RAW": 5
+      },
+      "description": "Refines coal dust into fuel."
+    },
+    {
+      "id": "launch_assembly",
+      "inputSize": 8,
+      "outputSize": 8,
+      "recipes": [
+        "rocket_part",
+        "satellite",
+        "station_module"
+      ],
+      "cost": {
+        "steel:PLATE": 20,
+        "motor:RAW": 10,
+        "frame:RAW": 10,
+        "processor:RAW": 5
+      },
+      "description": "Assembles rocket parts, satellites and station modules."
+    },
+    {
+      "id": "chest",
+      "inputSize": 0,
+      "outputSize": 0,
+      "recipes": [],
+      "cost": {
+        "iron:INGOT": 2
+      },
+      "description": "Stores items. Nothing in a chest counts for anything.",
+      "kind": "chest"
+    },
+    {
+      "id": "belt",
+      "inputSize": 0,
+      "outputSize": 0,
+      "recipes": [],
+      "cost": {
+        "iron:INGOT": 1
+      },
+      "description": "Moves one item at a time between neighbours.",
+      "kind": "belt",
+      "baseTime": 5
+    },
+    {
+      "id": "depot",
+      "inputSize": 8,
+      "outputSize": 0,
+      "recipes": [],
+      "cost": {
+        "iron:INGOT": 4
+      },
+      "description": "Ships everything delivered to it: counts for milestones and contracts, fills the Stockpile.",
+      "kind": "depot"
+    },
+    {
+      "id": "lab",
+      "inputSize": 8,
+      "outputSize": 0,
+      "recipes": [],
+      "cost": {
+        "iron:INGOT": 8
+      },
+      "description": "Consumes only the items the selected research needs and turns them into research progress.",
+      "kind": "lab"
+    }
+  ]
+}
