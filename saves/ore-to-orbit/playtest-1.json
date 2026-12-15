@@ -1,0 +1,650 @@
+{
+  "version": 1,
+  "tick": 13192,
+  "campaign": true,
+  "unlocks": {
+    "unrestricted": false,
+    "machines": [
+      "belt",
+      "chest",
+      "depot",
+      "furnace",
+      "lab",
+      "miner",
+      "press"
+    ],
+    "items": [
+      "coal",
+      "copper",
+      "iron"
+    ],
+    "recipes": [
+      "copper_wire",
+      "ingot_to_plate",
+      "iron_gear",
+      "universal_smelting"
+    ],
+    "maxTier": {
+      "furnace": 2,
+      "press": 2
+    },
+    "plots": [
+      [
+        0,
+        -2,
+        -1
+      ],
+      [
+        0,
+        -2,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  "modifiers": {},
+  "stockpile": {
+    "copper:WIRE": 114,
+    "iron:INGOT": 289,
+    "iron:PLATE": 147
+  },
+  "statistics": {
+    "produced": {
+      "copper:ORE": 244,
+      "iron:ORE": 3591
+    },
+    "crafted": {
+      "copper_wire": 57,
+      "ingot_to_plate": 187,
+      "universal_smelting": 949
+    },
+    "craftedItems": {
+      "copper:INGOT": 58,
+      "copper:WIRE": 114,
+      "iron:INGOT": 891,
+      "iron:PLATE": 187
+    },
+    "delivered": {},
+    "shipped": {
+      "copper:WIRE": 114,
+      "iron:INGOT": 326,
+      "iron:PLATE": 137
+    },
+    "beltMoves": 4700,
+    "placed": 28,
+    "removed": 4
+  },
+  "progression": {
+    "milestones": {
+      "completed": [
+        "first_ingots",
+        "pressing_on",
+        "wired"
+      ],
+      "victory": false
+    },
+    "research": {
+      "completed": [
+        "basic_metallurgy",
+        "wire_drawing",
+        "gears"
+      ],
+      "progress": {},
+      "stored": {}
+    },
+    "contracts": {
+      "enabled": false,
+      "fulfilled": [],
+      "completed": 0,
+      "failed": 0,
+      "finalVictory": false
+    },
+    "initialAnnounced": false,
+    "finalAnnounced": false
+  },
+  "entities": [
+    {
+      "pos": [
+        1,
+        0,
+        -4
+      ],
+      "type": "producer",
+      "id": "miner",
+      "tier": 1,
+      "item": "copper",
+      "state": "ORE",
+      "baseTime": 10,
+      "outputSize": 8,
+      "output": [
+        [
+          "copper:ORE",
+          10
+        ]
+      ],
+      "progress": 5.0
+    },
+    {
+      "pos": [
+        2,
+        0,
+        -4
+      ],
+      "type": "belt",
+      "baseMoveTime": 5,
+      "tier": 1,
+      "prefIn": "NEG_X",
+      "prefOut": "POS_X",
+      "buffer": [
+        [
+          "copper:ORE",
+          1
+        ]
+      ],
+      "progress": 3.0
+    },
+    {
+      "pos": [
+        3,
+        0,
+        -4
+      ],
+      "type": "crafter",
+      "id": "furnace",
+      "tier": 1,
+      "input": [
+        [
+          "copper:ORE",
+          100
+        ],
+        [
+          "copper:ORE",
+          75
+        ]
+      ],
+      "output": [],
+      "activeRecipe": "universal_smelting",
+      "progress": 8.0
+    },
+    {
+      "pos": [
+        3,
+        0,
+        -3
+      ],
+      "type": "belt",
+      "baseMoveTime": 5,
+      "tier": 1,
+      "prefIn": "NEG_Z",
+      "prefOut": "POS_Z",
+      "buffer": [],
+      "progress": 4.0
+    },
+    {
+      "pos": [
+        3,
+        0,
+        -2
+      ],
+      "type": "crafter",
+      "id": "press",
+      "tier": 1,
+      "input": [
+        [
+          "copper:INGOT",
+          1
+        ]
+      ],
+      "output": [],
+      "activeRecipe": "copper_wire",
+      "progress": 4.0
+    },
+    {
+      "pos": [
+        3,
+        0,
+        -1
+      ],
+      "type": "belt",
+      "baseMoveTime": 5,
+      "tier": 1,
+      "prefIn": "NEG_Z",
+      "prefOut": "POS_Z",
+      "buffer": [],
+      "progress": 5.0
+    },
+    {
+      "pos": [
+        -9,
+        0,
+        0
+      ],
+      "type": "producer",
+      "id": "miner",
+      "tier": 1,
+      "item": "iron",
+      "state": "ORE",
+      "baseTime": 10,
+      "outputSize": 8,
+      "output": [
+        [
+          "iron:ORE",
+          1
+        ]
+      ],
+      "progress": 6.0
+    },
+    {
+      "pos": [
+        -8,
+        0,
+        0
+      ],
+      "type": "belt",
+      "baseMoveTime": 5,
+      "tier": 1,
+      "buffer": [],
+      "progress": 0.0
+    },
+    {
+      "pos": [
+        -7,
+        0,
+        0
+      ],
+      "type": "crafter",
+      "id": "furnace",
+      "tier": 1,
+      "input": [
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          7
+        ]
+      ],
+      "output": [],
+      "progress": 0.0
+    },
+    {
+      "pos": [
+        -6,
+        0,
+        0
+      ],
+      "type": "belt",
+      "baseMoveTime": 5,
+      "tier": 1,
+      "prefIn": "NEG_X",
+      "prefOut": "POS_X",
+      "buffer": [
+        [
+          "iron:INGOT",
+          1
+        ]
+      ],
+      "progress": 1.0
+    },
+    {
+      "pos": [
+        -5,
+        0,
+        0
+      ],
+      "type": "crafter",
+      "id": "press",
+      "tier": 1,
+      "input": [
+        [
+          "iron:ORE",
+          1
+        ],
+        [
+          "iron:INGOT",
+          1
+        ]
+      ],
+      "output": [
+        [
+          "iron:PLATE",
+          29
+        ]
+      ],
+      "progress": 0.0
+    },
+    {
+      "pos": [
+        -4,
+        0,
+        0
+      ],
+      "type": "belt",
+      "baseMoveTime": 5,
+      "tier": 1,
+      "prefIn": "NEG_X",
+      "prefOut": "POS_X",
+      "buffer": [
+        [
+          "iron:PLATE",
+          1
+        ]
+      ],
+      "progress": 5.0
+    },
+    {
+      "pos": [
+        -3,
+        0,
+        0
+      ],
+      "type": "lab",
+      "tier": 1,
+      "inputSize": 8,
+      "input": [],
+      "consumed": 30
+    },
+    {
+      "pos": [
+        -1,
+        0,
+        0
+      ],
+      "type": "producer",
+      "id": "miner",
+      "tier": 1,
+      "item": "iron",
+      "state": "ORE",
+      "baseTime": 10,
+      "outputSize": 8,
+      "output": [
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          30
+        ]
+      ],
+      "progress": 2.0
+    },
+    {
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "type": "belt",
+      "baseMoveTime": 5,
+      "tier": 1,
+      "prefIn": "NEG_X",
+      "prefOut": "POS_X",
+      "buffer": [
+        [
+          "iron:ORE",
+          1
+        ]
+      ],
+      "progress": 5.0
+    },
+    {
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "type": "crafter",
+      "id": "furnace",
+      "tier": 1,
+      "input": [
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ]
+      ],
+      "output": [],
+      "activeRecipe": "universal_smelting",
+      "progress": 32.0
+    },
+    {
+      "pos": [
+        2,
+        0,
+        0
+      ],
+      "type": "belt",
+      "baseMoveTime": 5,
+      "tier": 1,
+      "prefIn": "NEG_X",
+      "prefOut": "POS_X",
+      "buffer": [],
+      "progress": 5.0
+    },
+    {
+      "pos": [
+        3,
+        0,
+        0
+      ],
+      "type": "depot",
+      "bufferSize": 8,
+      "buffer": [],
+      "shipped": 577
+    },
+    {
+      "pos": [
+        4,
+        0,
+        0
+      ],
+      "type": "belt",
+      "baseMoveTime": 5,
+      "tier": 1,
+      "prefIn": "POS_X",
+      "prefOut": "NEG_X",
+      "buffer": [],
+      "progress": 5.0
+    },
+    {
+      "pos": [
+        5,
+        0,
+        0
+      ],
+      "type": "crafter",
+      "id": "press",
+      "tier": 1,
+      "input": [
+        [
+          "iron:INGOT",
+          1
+        ]
+      ],
+      "output": [],
+      "progress": 0.0
+    },
+    {
+      "pos": [
+        6,
+        0,
+        0
+      ],
+      "type": "belt",
+      "baseMoveTime": 5,
+      "tier": 1,
+      "prefIn": "POS_X",
+      "prefOut": "NEG_X",
+      "buffer": [],
+      "progress": 5.0
+    },
+    {
+      "pos": [
+        7,
+        0,
+        0
+      ],
+      "type": "crafter",
+      "id": "furnace",
+      "tier": 1,
+      "input": [
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ],
+        [
+          "iron:ORE",
+          100
+        ]
+      ],
+      "output": [],
+      "activeRecipe": "universal_smelting",
+      "progress": 28.0
+    },
+    {
+      "pos": [
+        8,
+        0,
+        0
+      ],
+      "type": "belt",
+      "baseMoveTime": 5,
+      "tier": 1,
+      "prefIn": "POS_X",
+      "prefOut": "NEG_X",
+      "buffer": [
+        [
+          "iron:ORE",
+          1
+        ]
+      ],
+      "progress": 5.0
+    },
+    {
+      "pos": [
+        9,
+        0,
+        0
+      ],
+      "type": "producer",
+      "id": "miner",
+      "tier": 1,
+      "item": "iron",
+      "state": "ORE",
+      "baseTime": 10,
+      "outputSize": 8,
+      "output": [
+        [
+          "iron:ORE",
+          29
+        ]
+      ],
+      "progress": 7.0
+    }
+  ]
+}
