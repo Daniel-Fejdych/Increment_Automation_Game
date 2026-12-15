@@ -1,0 +1,4 @@
+--patch-module
+automationGame=_
+--add-reads
+automationGame=ALL-UNNAMED
